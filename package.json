@@ -61,7 +61,7 @@
     "nuxt": "^4.7.1",
     "prettier": "^3.10.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "typescript": "^6.0.3",
+    "typescript": "^7.0.2",
     "vite": "^8.4.1",
     "vitest": "^5.1.2",
     "vue-echarts": "^8.3.2",

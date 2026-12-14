@@ -53,24 +53,24 @@
     "@nuxt/eslint-config": "^1.17.0",
     "@nuxt/module-builder": "^1.0.4",
     "@nuxt/schema": "^4.7.1",
-    "@nuxt/test-utils": "^4.4.0",
-    "@types/node": "^26.6.11",
+    "@nuxt/test-utils": "^4.5.0",
+    "@types/node": "^26.6.12",
     "changelogen": "^0.6.2",
     "echarts": "^6.1.0",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "nuxt": "^4.7.1",
     "prettier": "^3.10.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "typescript": "^6.0.3",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vitest": "^5.1.2",
-    "vue-echarts": "^8.3.2",
-    "vue-tsc": "^3.4.0",
-    "wrangler": "^4.171.0"
+    "vue-echarts": "^8.4.0",
+    "vue-tsc": "^3.4.1",
+    "wrangler": "^4.173.1"
   },
   "peerDependencies": {
     "echarts": "^6.1.0",
-    "vue-echarts": "^8.3.2"
+    "vue-echarts": "^8.4.0"
   },
   "stackblitz": {
     "startCommand": "pnpm run dev:prepare && pnpm run dev"

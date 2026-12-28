@@ -6,14 +6,14 @@
     "build": "nuxi build"
   },
   "dependencies": {
-    "@iconify-json/lucide": "^1.2.165",
-    "@iconify-json/simple-icons": "^1.2.106",
-    "@iconify-json/vscode-icons": "^1.2.105",
-    "@nuxt/content": "^3.17.0",
+    "@iconify-json/lucide": "^1.2.169",
+    "@iconify-json/simple-icons": "^1.2.107",
+    "@iconify-json/vscode-icons": "^1.2.110",
+    "@nuxt/content": "^3.17.1",
     "@nuxt/ui": "4.2.1",
-    "@takumi-rs/core": "^2.23.2",
-    "nuxt-llms": "^0.3.2",
-    "nuxt-og-image": "^7.4.0"
+    "@takumi-rs/core": "^2.24.1",
+    "nuxt-llms": "^0.3.3",
+    "nuxt-og-image": "^7.4.1"
   },
   "devDependencies": {
     "@nuxt/eslint": "^1.17.0",
